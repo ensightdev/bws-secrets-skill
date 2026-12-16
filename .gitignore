@@ -1,0 +1,19 @@
+# Credentials and local configuration
+.env
+.env.*
+*.token
+*access-token*
+secrets/
+*.secrets
+bws-token*
+
+# Dependencies and logs
+node_modules/
+*.log
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
